@@ -1,7 +1,7 @@
 CFLAGS = -march=native -O3 -pipe
 CFLAGS += -funroll-loops -ffast-math
-CFLAGS += -Wall -Wextra -pedantic
-CFLAGS += -g -MD
+# CFLAGS += -Wall -Wextra -pedantic
+# CFLAGS += -g -MD
 
 SRCS = main.c
 PROGNAME = mkcd
