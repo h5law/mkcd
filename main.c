@@ -15,15 +15,12 @@
 #define PROGNAME "mkcd"
 #endif
 
-#ifndef VERBOSE
-#define VERBOSE 0
-#endif
-
 extern char **environ;
+static int verbose = 0;
 
 #define LOG(...)                                  \
     do {                                          \
-        if (VERBOSE == 1)                         \
+        if (verbose == 1)                         \
             fprintf(stdout, __VA_ARGS__);         \
     } while (0);
 
@@ -86,8 +83,10 @@ int main(int argc, char **argv)
     while ((opt = getopt(argc, argv, "v")) != -1) {
         switch (opt) {
         case 'v':
-#undef VERBOSE
-#define VERBOSE 1
+            verbose = 1;
+            break;
+        default:
+            verbose = 0;
             break;
         }
     }
