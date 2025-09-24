@@ -1,0 +1,7 @@
+.cache/
+*.o
+*.d
+*.core
+*~
+*.swp
+mkcd
