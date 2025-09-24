@@ -134,7 +134,7 @@ change:
     if (shell == NULL)
         shell = "/bin/sh";
 
-    execve(shell, (char * const[]){shell, "-i", NULL}, environ);
+    execve(shell, (char * const[]){shell, NULL}, environ);
     perror(PROGNAME);
     exit(8);
 }
